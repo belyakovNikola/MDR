@@ -1,0 +1,51 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+.venv/
+venv/
+ENV/
+
+.env
+.env.local
+.env.production
+
+.idea/
+.vscode/
+*.swp
+*.swo
+.zed/
+
+.DS_Store
+Thumbs.db
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+*.log
+logs/
+
+*.db
+*.sqlite3
+
+docker-compose.override.yml
+
+# Pre-commit
+.secrets.baseline
+
+# Alembic (не игнорируем версии миграций!)
+# но игнорируем временные файлы
+alembic/README
+
+# Кэш инструментов
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Логи
+*.log

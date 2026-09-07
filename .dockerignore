@@ -1,0 +1,56 @@
+# ============================================
+# Исключаем лишнее из Docker-образа
+# ============================================
+
+# Виртуальные окружения
+.venv/
+venv/
+ENV/
+
+# Git
+.git/
+.gitignore
+
+# IDE и настройки
+.idea/
+.vscode/
+.zed/
+*.swp
+*.swo
+
+# Кэш инструментов
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Тесты и документация
+tests/
+docs/
+*.md
+
+# Логи и временные файлы
+*.log
+logs/
+tmp/
+
+# Переменные окружения (никогда не включаем в образ!)
+.env
+.env.local
+.env.production
+
+# Docker (избегаем рекурсии)
+docker-compose*.yml
+Dockerfile
+.dockerignore
+
+# Скрипты разработки
+scripts/
+Makefile
+
+# Pre-commit
+.pre-commit-config.yaml
+.secrets.baseline
